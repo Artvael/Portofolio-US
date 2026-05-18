@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STRATUM COMMAND - INTEL ARCHIVE</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts (Approximating Stratum/FFDINWeb with Metropolis/Fira Sans as per config) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @font-face {
+            font-family: 'metropolis';
+            src: url('https://fonts.cdnfonts.com/s/14352/Metropolis-Regular.woff') format('woff');
+            font-weight: 400;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'metropolis';
+            src: url('https://fonts.cdnfonts.com/s/14352/Metropolis-Medium.woff') format('woff');
+            font-weight: 500;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'metropolis';
+            src: url('https://fonts.cdnfonts.com/s/14352/Metropolis-Black.woff') format('woff');
+            font-weight: 900;
+            font-style: normal;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#5d657f",
+                      "on-surface": "#dce2fa",
+                      "surface-container-lowest": "#070e1e",
+                      "on-background": "#dce2fa",
+                      "inverse-on-surface": "#2a3042",
+                      "text-primary": "#FFFFFF",
+                      "on-secondary-fixed-variant": "#3e465f",
+                      "on-secondary-container": "#acb4d1",
+                      "on-secondary": "#273047",
+                      "on-primary": "#1000a9",
+                      "background-black": "#090C26",
+                      "on-tertiary-container": "#dde3ff",
+                      "surface-container-low": "#151b2c",
+                      "secondary-container": "#3e465f",
+                      "on-tertiary": "#283047",
+                      "surface-bright": "#33394b",
+                      "error": "#ffb4ab",
+                      "surface-container": "#191f30",
+                      "secondary-fixed": "#dae2ff",
+                      "on-error-container": "#ffdad6",
+                      "accent-cyan": "#4747FF",
+                      "inverse-surface": "#dce2fa",
+                      "error-container": "#93000a",
+                      "on-primary-fixed": "#06006c",
+                      "input-text": "#000000",
+                      "text-muted": "#70768B",
+                      "surface-container-highest": "#2e3447",
+                      "inverse-primary": "#3f3ef8",
+                      "primary-fixed": "#e1e0ff",
+                      "outline": "#908fa2",
+                      "surface-container-high": "#23293b",
+                      "surface": "#0c1324",
+                      "tertiary-fixed": "#dae2ff",
+                      "surface-slate": "#242C43",
+                      "on-surface-variant": "#c6c4d9",
+                      "on-primary-container": "#e2e1ff",
+                      "outline-variant": "#454556",
+                      "on-secondary-fixed": "#121b31",
+                      "surface-tint": "#c0c1ff",
+                      "background-deep": "#0E172D",
+                      "input-bg": "#FFFFFF",
+                      "on-tertiary-fixed": "#131b31",
+                      "primary-fixed-dim": "#c0c1ff",
+                      "surface-dim": "#0c1324",
+                      "on-primary-fixed-variant": "#2011e3",
+                      "on-tertiary-fixed-variant": "#3e465e",
+                      "primary": "#c0c1ff",
+                      "tertiary": "#bec6e3",
+                      "surface-variant": "#2e3447",
+                      "tertiary-fixed-dim": "#bec6e3",
+                      "secondary-fixed-dim": "#bdc6e3",
+                      "background": "#0c1324",
+                      "on-error": "#690005",
+                      "success-green": "#468254",
+                      "primary-container": "#4747ff",
+                      "secondary": "#bdc6e3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "space-lg": "32px",
+                      "container-max": "1140px",
+                      "space-sm": "8px",
+                      "space-xs": "4px",
+                      "space-md": "16px",
+                      "unit": "4px",
+                      "space-xl": "48px",
+                      "nav-height": "156px"
+              },
+              "fontFamily": {
+                      "nav-link": [
+                              "metropolis"
+                      ],
+                      "body-md": [
+                              "firaSans"
+                      ],
+                      "headline-lg": [
+                              "metropolis"
+                      ],
+                      "headline-lg-mobile": [
+                              "metropolis"
+                      ],
+                      "body-lg": [
+                              "firaSans"
+                      ],
+                      "display-lg": [
+                              "metropolis"
+                      ],
+                      "label-caps": [
+                              "firaSans"
+                      ],
+                      "body-bold": [
+                              "firaSans"
+                      ],
+                      "headline-md": [
+                              "metropolis"
+                      ]
+              },
+              "fontSize": {
+                      "nav-link": [
+                              "17px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "900"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "900"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "900"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.08em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-bold": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "900"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background-black text-on-surface font-body-md text-body-md antialiased selection:bg-accent-cyan selection:text-text-primary">
+<!-- Shared Component: TopNavBar -->
+<nav class="bg-background-black dark:bg-background-black border-b border-outline/20 sticky top-0 z-50">
+<div class="flex justify-between items-center h-[156px] px-space-lg max-w-[1140px] mx-auto w-full">
+<!-- Brand Logo -->
+<div class="font-display-lg text-display-lg font-black text-primary tracking-tighter">
+                STRATUM_PORTFOLIO
+            </div>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center gap-space-lg h-full">
+<a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary hover:shadow-[0_0_0_1px_rgba(255,255,255,0.1)] transition-all flex items-center h-full px-2" href="#">MISSION</a>
+<a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary hover:shadow-[0_0_0_1px_rgba(255,255,255,0.1)] transition-all flex items-center h-full px-2" href="#">OPERATIONS</a>
+<a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary hover:shadow-[0_0_0_1px_rgba(255,255,255,0.1)] transition-all flex items-center h-full px-2" href="#">LOGISTICS</a>
+<!-- Active State -->
+<a class="font-nav-link text-nav-link uppercase text-primary border-b-2 border-primary pb-1 flex items-center h-full px-2 mt-1" href="#">INTEL</a>
+<a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary hover:shadow-[0_0_0_1px_rgba(255,255,255,0.1)] transition-all flex items-center h-full px-2" href="#">CONTACT</a>
+</div>
+<!-- Search & Actions -->
+<div class="flex items-center gap-space-md">
+<button aria-label="Search" class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+<button class="bg-accent-cyan text-text-primary font-nav-link text-nav-link uppercase px-6 py-3 rounded-none hover:bg-inverse-primary hover:shadow-[0_4px_12px_rgba(0,0,0,0.3)] transition-all active:scale-[0.98] duration-75">
+                    ENLIST
+                </button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="max-w-[1140px] mx-auto px-space-lg py-space-xl min-h-screen">
+<!-- Header Section -->
+<header class="mb-space-xl border-b border-outline/20 pb-space-md">
+<h1 class="font-headline-lg text-headline-lg text-text-primary uppercase tracking-tight">
+                INTEL ARCHIVE
+            </h1>
+<p class="font-body-lg text-body-lg text-text-muted mt-space-sm max-w-2xl">
+                Classified tactical interface designs and systems architecture. Data is organized by functional category for rapid retrieval.
+            </p>
+</header>
+<!-- Filter Bar -->
+<div class="flex flex-wrap items-center gap-space-md mb-space-lg">
+<button class="font-label-caps text-label-caps text-background-black bg-primary px-4 py-2 rounded-none transition-all cursor-default">
+                ALL SYSTEMS
+            </button>
+<button class="font-label-caps text-label-caps text-text-muted border border-outline/20 hover:text-text-primary hover:border-outline/50 px-4 py-2 rounded-none transition-all">
+                UI / UX
+            </button>
+<button class="font-label-caps text-label-caps text-text-muted border border-outline/20 hover:text-text-primary hover:border-outline/50 px-4 py-2 rounded-none transition-all">
+                HARDWARE
+            </button>
+<button class="font-label-caps text-label-caps text-text-muted border border-outline/20 hover:text-text-primary hover:border-outline/50 px-4 py-2 rounded-none transition-all">
+                AEROSPACE
+            </button>
+<button class="font-label-caps text-label-caps text-text-muted border border-outline/20 hover:text-text-primary hover:border-outline/50 px-4 py-2 rounded-none transition-all">
+                TELEMETRY
+            </button>
+</div>
+<!-- Project Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Card 1 -->
+<article class="bg-surface-slate group cursor-pointer border border-outline/10 hover:border-outline/30 hover:bg-surface-variant hover:shadow-[0_8px_24px_rgba(0,0,0,0.3)] transition-all duration-200 flex flex-col">
+<div class="h-56 bg-surface-container-lowest relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center opacity-70 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-105" data-alt="A highly detailed close-up of a complex data visualization dashboard displayed on a high-resolution dark monitor. The UI features stark, military-technical aesthetics with geometric charts, radar plots, and dense numerical telemetry. The color scheme is predominantly deep dark blues and slate grays, accented by vibrant cyan and stark white typography for critical data points. The overall mood is cold, precise, and highly analytical, fitting a tactical command center environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDiQyTh1MI-qmgmpJptRh5o6d2F8OQ9ExtaZf5cqK5IBrazFaIq2F4aqF9BZQYss3sadTIp6JaviWEsLc29Mts9iFWpLqg215JbAH_2pxyRznIMjrAdESu0OAl8EGq8TVqiFEqTU9aRhSboX3dzZ_urawjJ50zkd8LoTNzy5JFugQ1pmJRKtEGS8T32i0vgklkYBGxKWxWQq0nTaC-9Dy9rT49c0tMOQ7WF8eQ3VQIXv-W_jcsP6MJ9NOcU3gXmGqnDXDcLWt8z-A');">
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex gap-2 mb-4">
+<span class="font-label-caps text-label-caps text-text-muted bg-surface-container-lowest border border-outline/10 px-2 py-1">UI / UX</span>
+<span class="font-label-caps text-label-caps text-text-muted bg-surface-container-lowest border border-outline/10 px-2 py-1">TELEMETRY</span>
+</div>
+<h3 class="font-nav-link text-nav-link text-text-primary uppercase mb-2">Project: VANGUARD-7</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mt-auto">
+                        High-altitude reconnaissance interface designed for real-time asset tracking and threat assessment. Features low-latency data parsing.
+                    </p>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-slate group cursor-pointer border border-outline/10 hover:border-outline/30 hover:bg-surface-variant hover:shadow-[0_8px_24px_rgba(0,0,0,0.3)] transition-all duration-200 flex flex-col">
+<div class="h-56 bg-surface-container-lowest relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center opacity-70 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-105" data-alt="An industrial design schematic showing the internal mechanisms of a piece of advanced aerospace hardware. The image is rendered in a dark mode, blueprint style with crisp white lines on a deep navy and slate background. Technical annotations and grid lines surround the central component, emphasizing precision engineering. The aesthetic is strictly utilitarian, functional brutalism, lacking any decorative elements, focusing purely on structural integrity and technical specs." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDRDJbtFTvjy0gqWIw1nktW55Q0yVuvLfo0L80Jjl8xhJNjALzH7cXfSaen-Io5aKibzsvyrZx4pwScDCnuEnoC3-O_-JOhI0HnM0sk1lTerLaF22ccfsMNJUUE1tm8h-yTHDJ75tU7K40NLdYfYMn25g9PgCRRixxDtS4O20cn85x9lArGIWNMAyTx1031aPH1OY724UDVUnwjKgo-pSlWPTvH0pgyl07xL043YpU6HJVZtJYGZxwjEFuvd5bsbY07VE7W3WDrvw');">
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex gap-2 mb-4">
+<span class="font-label-caps text-label-caps text-text-muted bg-surface-container-lowest border border-outline/10 px-2 py-1">HARDWARE</span>
+</div>
+<h3 class="font-nav-link text-nav-link text-text-primary uppercase mb-2">Drone Core Chassis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mt-auto">
+                        Structural schematics for the Mk. IV unmanned aerial vehicle, prioritizing weight reduction and payload capacity under extreme stress.
+                    </p>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-slate group cursor-pointer border border-outline/10 hover:border-outline/30 hover:bg-surface-variant hover:shadow-[0_8px_24px_rgba(0,0,0,0.3)] transition-all duration-200 flex flex-col">
+<div class="h-56 bg-surface-container-lowest relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center opacity-70 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-105" data-alt="A macro shot of a sophisticated server rack illuminating a dark, secure data center environment. Multiple network cables are neatly organized, connecting into ports that emit a cold, intense blue LED glow. The surrounding infrastructure is constructed from matte black metal, reflecting a military-technical design ethos. The lighting is low-key, highlighting only the functional indicators and connection points, conveying a sense of secure, high-performance data processing." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBlPNsJRN5d9NVCpR6kPw8e90ry9tdjBVYNuBQqBE4cPs981IDSlQAWS9ZkPPuNKPfIrufQN2MCyU0r-Gs13r9y3vciPb2S-H6Bek318KD62FUh0B4V_EMxQUO-gUovj1LOH2cbA-rbCN0HeNU-xalRWyfJQtTd8jBLQeMFjmFULkWc1EI7NkjvhL4C6cnTUbZoZOtOJoXC1-Of6kD5zR36z78mwvxUU08_3xWDleIgEiJpQIFnG8e1FtxR0SSigXn3fuzo3OJpZw');">
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex gap-2 mb-4">
+<span class="font-label-caps text-label-caps text-text-muted bg-surface-container-lowest border border-outline/10 px-2 py-1">SYSTEMS</span>
+<span class="font-label-caps text-label-caps text-text-muted bg-surface-container-lowest border border-outline/10 px-2 py-1">NETWORK</span>
+</div>
+<h3 class="font-nav-link text-nav-link text-text-primary uppercase mb-2">NEXUS Grid Topology</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mt-auto">
+                        Encrypted distributed network architecture designed to withstand sustained electronic warfare and maintain operational continuity.
+                    </p>
+</div>
+</article>
+</div>
+</main>
+<!-- Shared Component: Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline/10 w-full mt-auto">
+<div class="max-w-[1140px] mx-auto py-space-xl px-space-lg flex flex-col md:flex-row justify-between items-center gap-space-md">
+<!-- Copyright -->
+<div class="font-body-md text-body-md text-text-muted order-2 md:order-1 text-center md:text-left">
+                © 2024 STRATUM COMMAND. ALL RIGHTS RESERVED. DATA CLASSIFIED.
+            </div>
+<!-- Brand Logo Mark -->
+<div class="font-label-caps text-label-caps font-bold text-outline order-1 md:order-2">
+                STRATUM // SECURE
+            </div>
+<!-- Links -->
+<div class="flex gap-space-md order-3 md:order-3">
+<a class="font-label-caps text-label-caps text-text-muted hover:text-on-surface transition-colors" href="#">PRIVACY POLICY</a>
+<a class="font-label-caps text-label-caps text-text-muted hover:text-on-surface transition-colors" href="#">TERMS OF ENGAGEMENT</a>
+<a class="font-label-caps text-label-caps text-text-muted hover:text-on-surface transition-colors" href="#">SYSTEM STATUS</a>
+</div>
+</div>
+</footer>
+</body></html>
